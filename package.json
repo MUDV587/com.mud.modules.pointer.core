@@ -1,0 +1,13 @@
+{
+  "name": "com.mud.modules.pointer.core",
+  "version": "0.1.0",
+  "displayName": "MUD.Modules.Pointer.Core",
+  "description": "Generic pointer input abstraction: PointerSnapshot data and IPointerSource.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "category": "Framework",
+  "type": "library",
+  "dependencies": {},
+  "keywords": [ "pointer", "input", "touch", "mouse", "pen" ],
+  "author": { "name": "MUD", "email": "1071458987@qq.com", "url": "https://github.com/MUDV587" }
+}
